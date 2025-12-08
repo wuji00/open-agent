@@ -1,0 +1,165 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "settings": "Settings",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "starOnGitHub": "Star on GitHub",
+    "send": "Send",
+    "stop": "Stop",
+    "linkNotReliable": "This link might be a hallucination from AI model and may not be reliable.",
+    "noResult": "No result"
+  },
+  "messageInput": {
+    "placeholder": "What can I do for you?",
+    "placeholderWithRag": "What can I do for you? \nYou may refer to RAG resources by using @."
+  },
+  "header": {
+    "title": "OpenAgent"
+  },
+  "hero": {
+    "title": "Deep Research",
+    "subtitle": "at Your Fingertips",
+    "description": "Meet OpenAgent, your personal Deep Research assistant. With powerful tools like search engines, web crawlers, Python and MCP services, it delivers instant insights, comprehensive reports, and even captivating podcasts.",
+    "footnote": "* DEER stands for Deep Exploration and Efficient Research."
+  },
+  "settings": {
+    "title": "OpenAgent Settings",
+    "description": "Manage your OpenAgent settings here.",
+    "addServers": "Add Servers",
+    "cancel": "Cancel",
+    "addNewMCPServers": "Add New MCP Servers",
+    "mcpConfigDescription": "OpenAgent uses the standard JSON MCP config to create a new server.",
+    "pasteConfigBelow": "Paste your config below and click \"Add\" to add new servers.",
+    "add": "Add",
+    "general": {
+      "title": "General",
+      "autoAcceptPlan": "Allow automatic acceptance of plans",
+      "enableClarification": "Allow clarification",
+      "maxClarificationRounds": "Max clarification rounds",
+      "maxClarificationRoundsDescription": "Maximum number of clarification rounds when clarification is enabled (default: 3).",
+      "maxPlanIterations": "Max plan iterations",
+      "maxPlanIterationsDescription": "Set to 1 for single-step planning. Set to 2 or more to enable re-planning.",
+      "maxStepsOfPlan": "Max steps of a research plan",
+      "maxStepsDescription": "By default, each research plan has 3 steps.",
+      "maxSearchResults": "Max search results",
+      "maxSearchResultsDescription": "By default, each search step has 3 results."
+    },
+    "mcp": {
+      "title": "MCP Servers",
+      "description": "The Model Context Protocol boosts OpenAgent by integrating external tools for tasks like private domain searches, web browsing, food ordering, and more. Click here to",
+      "learnMore": "learn more about MCP.",
+      "enableDisable": "Enable/disable server",
+      "deleteServer": "Delete server",
+      "editServer": "Edit server",
+      "refreshServer": "Refresh server",
+      "editServerDescription": "Edit the MCP server configuration",
+      "editServerNote": "Update the server configuration in JSON format",
+      "disabled": "Disabled",
+      "new": "New",
+      "invalidJson": "Invalid JSON format",
+      "validationFailed": "Validation failed",
+      "missingServerName": "Missing server name"
+    },
+    "about": {
+      "title": "About"
+    },
+    "reportStyle": {
+      "writingStyle": "Writing Style",
+      "chooseTitle": "Choose Writing Style",
+      "chooseDesc": "Select the writing style for your research reports. Different styles are optimized for different audiences and purposes.",
+      "academic": "Academic",
+      "academicDesc": "Formal, objective, and analytical with precise terminology",
+      "popularScience": "Popular Science",
+      "popularScienceDesc": "Engaging and accessible for general audience",
+      "news": "News",
+      "newsDesc": "Factual, concise, and impartial journalistic style",
+      "socialMedia": "Social Media",
+      "socialMediaDesc": "Concise, attention-grabbing, and shareable",
+      "strategicInvestment": "Strategic Investment",
+      "strategicInvestmentDesc": "Deep, comprehensive analysis for strategic investment institutions with actionable insights"
+    }
+  },
+  "footer": {
+    "quote": "Originated from Open Source, give back to Open Source.",
+    "license": "Licensed under MIT License",
+    "copyright": "OpenAgent"
+  },
+  "chat": {
+    "page": {
+      "loading": "Loading OpenAgent...",
+      "welcomeUser": "Welcome, {username}",
+      "starOnGitHub": "Star OpenAgent on GitHub"
+    },
+    "welcome": {
+      "greeting": "👋 Hello, there!",
+      "description": "Welcome to 🦌 OpenAgent, a deep research assistant built on cutting-edge language models, helps you search on web, browse information, and handle complex tasks."
+    },
+    "conversationStarters": [
+      "How did the costumes and identity markers of donors in Dunhuang murals evolve across different dynasties, and how do these details reflect the social hierarchy and Sino-foreign cultural exchanges of the time?",
+      "What kind of commercial and aesthetic logic do Chinese-style games follow in their 'symbolic' adaptation of historical figures, and what dual impacts do such adaptations have on young people's perception of history?",
+      "When Generation Z pursues national tide products, what are the respective weights of 'cultural identity' and 'consideration of quality-price ratio', and what differences exist in this balance across different categories (clothing / cosmetics / digital products)?",
+      "What 'hybrid strategies' did Genshin Impact adopt in the cultural construction of regions such as Liyue and Natlan, and how do these strategies simultaneously achieve the expression of Oriental culture and resonance among global players?"
+    ],
+    "inputBox": {
+      "deepThinking": "Deep Thinking",
+      "deepThinkingTooltip": {
+        "title": "Deep Thinking Mode: {status}",
+        "description": "When enabled, OpenAgent will use reasoning model ({model}) to generate more thoughtful plans."
+      },
+      "investigation": "Investigation",
+      "investigationTooltip": {
+        "title": "Investigation Mode: {status}",
+        "description": "When enabled, OpenAgent will perform a quick search before planning. This is useful for researches related to ongoing events and news."
+      },
+      "enhancePrompt": "Enhance prompt with AI",
+      "on": "On",
+      "off": "Off"
+    },
+    "research": {
+      "deepResearch": "Deep Research",
+      "researching": "Researching...",
+      "generatingReport": "Generating report...",
+      "reportGenerated": "Report generated",
+      "open": "Open",
+      "close": "Close",
+      "deepThinking": "Deep Thinking",
+      "report": "Report",
+      "activities": "Activities",
+      "generatePodcast": "Generate podcast",
+      "edit": "Edit",
+      "copy": "Copy",
+      "downloadReport": "Download report as markdown",
+      "searchingFor": "Searching for",
+      "reading": "Reading",
+      "runningPythonCode": "Running Python code",
+      "errorExecutingCode": "Error when executing the above code",
+      "executionOutput": "Execution output",
+      "retrievingDocuments": "Retrieving documents from RAG",
+      "running": "Running",
+      "generatingPodcast": "Generating podcast...",
+      "nowPlayingPodcast": "Now playing podcast...",
+      "podcast": "Podcast",
+      "errorGeneratingPodcast": "Error when generating podcast. Please try again.",
+      "downloadPodcast": "Download podcast"
+    },
+    "messages": {
+      "replaying": "Replaying",
+      "replayDescription": "OpenAgent is now replaying the conversation...",
+      "replayHasStopped": "The replay has been stopped.",
+      "replayModeDescription": "You're now in OpenAgent's replay mode. Click the \"Play\" button on the right to start.",
+      "play": "Play",
+      "fastForward": "Fast Forward",
+      "demoNotice": "* This site is for demo purposes only. If you want to try your own question, please",
+      "clickHere": "click here",
+      "cloneLocally": "to clone it locally and run it."
+    },
+    "multiAgent": {
+      "moveToPrevious": "Move to the previous step",
+      "playPause": "Play / Pause",
+      "moveToNext": "Move to the next step",
+      "toggleFullscreen": "Toggle fullscreen"
+    }
+  }
+}
